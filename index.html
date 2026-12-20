@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Organizador de Tarefas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Organize suas tarefas, simplifique seu dia.</p>
+    </header>
+
+    <main>
+        <section class="task-form">
+            <h2>Minhas tarefas</h2>
+
+            <form id="task-form">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="Digite uma nova tarefa..."
+                    required
+                >
+                <button type="submit">Adicionar</button>
+            </form>
+        </section>
+
+        <section class="task-list">
+            <div class="filters">
+                <button type="button" data-filter="all">Todas</button>
+                <button type="button" data-filter="pending">Pendentes</button>
+                <button type="button" data-filter="completed">Concluídas</button>
+            </div>
+
+            <ul id="task-list"></ul>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
