@@ -8,15 +8,15 @@ O objetivo principal do projeto é aplicar boas práticas de desenvolvimento col
 
 # Funcionalidades
 
-[X] Estrutura inicial do projeto e arquivos base
-[X] Interface HTML semântica
-[X] Identidade visual em Dark Mode (`css/style.css`)
-[X] Adicionar tarefas
-[X] Listar tarefas cadastradas
-[X] Marcar tarefas como concluídas
-[X] Excluir tarefas
-[X] Filtrar tarefas por status (`Todas`, `Pendentes` e `Concluídas`)
-[X] Salvar tarefas no navegador com `LocalStorage`
+- [X] Estrutura inicial do projeto e arquivos base
+- [X] Interface HTML semântica
+- [X] Identidade visual em Dark Mode (`css/style.css`)
+- [X] Adicionar tarefas
+- [X] Listar tarefas cadastradas
+- [X] Marcar tarefas como concluídas
+- [X] Excluir tarefas
+- [X] Filtrar tarefas por status (`Todas`, `Pendentes` e `Concluídas`)
+- [X] Salvar tarefas no navegador com `LocalStorage`
 
 # Identidade Visual
 
